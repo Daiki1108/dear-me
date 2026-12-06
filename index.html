@@ -5,36 +5,50 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'">
-<title>Dear Me.｜自分に宛てる小さな手紙</title>
+<meta name="description" content="自分の一番の味方になる。日常とつらい日のための、任意で取り組める短い手紙のワーク。"><title>Dear Me.｜自分の一番の味方になる。</title>
 <style>
 :root{color-scheme:light;--ink:#263e35;--muted:#53675d;--paper:#faf8f1;--border:#c9d1c4;--green:#255342;--rust:#973f32}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--paper);color:var(--ink);font:1rem/1.8 system-ui,"Hiragino Sans",sans-serif}header,main,footer{max-width:1080px;margin:auto;padding-inline:clamp(16px,4vw,48px)}header{min-height:76px;border-bottom:1px solid var(--border);display:flex;align-items:center;justify-content:space-between;gap:8px}.logo{font:italic bold 1.7rem Georgia,serif;color:var(--ink);letter-spacing:-.06em}nav{display:flex;gap:8px}button,summary,a{touch-action:manipulation}button{font:inherit;cursor:pointer;color:inherit}.link{padding:8px;background:none;border:0;text-decoration:underline;text-underline-offset:5px}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #b85c33;outline-offset:3px}main{padding-block:clamp(28px,5vw,64px)}h1,h2,h3,p{margin:0 0 .7em}h1,h2,h3{line-height:1.5}h1,h2,.serif{font-family:"Yu Mincho","Hiragino Mincho ProN",serif}h1{font-size:clamp(2.1rem,4.8vw,3.8rem);letter-spacing:-.04em}h2{font-size:clamp(1.55rem,3vw,2.15rem)}p{line-height:1.95}.hero{position:relative;overflow:hidden;background:#e4eadf;border:1px solid #bfcebd;border-radius:6px;padding:clamp(24px,5vw,60px);display:grid;grid-template-columns:1.7fr 1fr;align-items:center;gap:20px}.hero p{max-width:34em}.hero .primary{margin-top:12px}.mail{position:relative;margin:auto;width:min(100%,230px);aspect-ratio:1.55;background:#faf3dc;box-shadow:0 12px 22px #344b3529;transform:rotate(-8deg);border:1px solid #a39976;isolation:isolate}.mail:before{content:"";position:absolute;inset:0;background:#c7bda0;clip-path:polygon(0 0,50% 69%,100% 0,100% 1.8%,50% 71%,0 1.8%)}.seal{position:absolute;left:43%;top:51%;width:17%;aspect-ratio:1;background:#aa5143;border:4px double #cf7a65;border-radius:48% 53% 46% 49%;box-shadow:1px 2px 2px #664c382e}.primary,.secondary,.danger{padding:10px 20px;min-height:45px;border-radius:6px;border:1px solid var(--green);font-weight:650}.primary{background:var(--green);color:white}.secondary,.danger{background:transparent}.danger{color:var(--rust);border-color:var(--rust)}button:hover{filter:brightness(.94)}.caption,.note{color:var(--muted);font-size:.92rem}.home-info{margin-top:32px}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.steps article{border-top:2px solid var(--border);padding-top:14px}.steps article b{color:var(--rust);font:italic 1.2rem Georgia,serif}.steps h3{margin:.3em 0;font-size:1.15rem}.steps p{margin:0;color:var(--muted)}.panel{max-width:740px;margin:auto;background:#fffcf5;border:1px solid var(--border);border-radius:7px;padding:clamp(18px,4vw,42px)}label{display:block;font-weight:650;margin-top:18px}textarea,select{display:block;font:inherit;color:inherit;background:#fffefb;border:1px solid #809386;border-radius:5px;width:100%;margin:6px 0 12px;padding:10px 12px}textarea{min-height:94px;resize:vertical}textarea::placeholder{color:#68736b}progress{width:100%;accent-color:var(--green);height:8px}.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px;margin-top:24px}.quote{white-space:pre-wrap;overflow-wrap:anywhere;border-left:3px solid #bc8268;margin:16px 0;padding:12px 18px;background:#f3ede1}details{padding:12px 0;border-top:1px solid var(--border)}summary{cursor:pointer;font-weight:650;padding:6px 0}a{color:var(--green)}footer{padding-block:20px 36px;border-top:1px solid var(--border);font-size:.9rem;color:var(--muted)}footer p{margin:0}.rec{margin:12px 0}.rec dd{margin-left:0;white-space:pre-wrap;overflow-wrap:anywhere}.rec dt{font-weight:650;margin-top:8px}#notice{color:var(--rust);font-weight:bold}h2:focus{outline:none}@media(max-width:680px){.hero{grid-template-columns:1fr;padding-top:28px}.mail{position:absolute;right:20px;top:22px;width:57px}.hero h1{padding-right:55px}.steps{grid-template-columns:1fr;gap:12px}header{min-height:64px}.link{font-size:.94rem;padding:8px 4px}.actions>*{flex-grow:1}.hero p{max-width:none}}
-</style>
+.hero h1{max-width:9em;text-wrap:balance}.routes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px}.routes article{display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--border);border-top:3px solid #668574;background:#fffcf5;padding:clamp(18px,3vw,28px);border-radius:6px}.routes article:nth-child(2){border-top-color:#ae7865}.routes p{flex:1}.routes button{margin-top:6px}</style>
 </head>
 <body>
 <header><span class="logo" lang="en">Dear Me.</span><nav aria-label="メニュー"><button class="link" id="workNav">ワーク</button><button class="link" id="historyNav">過去の記録</button><button class="link" id="refsNav">研究背景</button></nav></header>
 <main>
 <section id="home">
-<div class="hero"><div><h1>わたしへ、<br>ひとこと。</h1><p>誰かと見た目を比べて、気持ちが沈んだ日に。友人にかけるような言葉を、今の自分にも届けてみませんか。</p><button class="primary" id="start">手紙を書きはじめる</button><p class="caption">すべて任意です。空欄のままでも進めます。</p></div><div class="mail" aria-hidden="true"><i class="seal"></i></div></div>
-<div class="home-info"><h2>手紙を書く流れ</h2><div class="steps"><article><b>01</b><h3>気づく</h3><p>起きたことと、頭に浮かんだ考えを分けてみる。</p></article><article><b>02</b><h3>言葉をかける</h3><p>同じ気持ちの友人を思い浮かべて、自分にも一言。</p></article><article><b>03</b><h3>からだに目を向ける</h3><p>今日、感じたりできたりしたことをひとつ振り返る。</p></article></div></div></section>
+<div class="hero"><div><h1>自分の一番の味方になる。</h1><p>ふつうの一日にも、失敗が頭から離れない日にも。今日の自分に、短い手紙を宛ててみませんか。</p></div><div class="mail" aria-hidden="true"><i class="seal"></i></div></div>
+<div class="home-info"><h2>今日はどちらを書きますか？</h2><p class="note">どの問いも任意です。ひとことでも、空欄のままでも進めます。</p>
+<div class="routes"><article><h3>日常の振り返り</h3><p>いつもの一場面から、小さな工夫や大切にしたことを拾います。</p><button class="primary" id="daily">日常の手紙を書く</button></article><article><h3>つらい日の振り返り</h3><p>比べてしまった日や失敗した日に、出来事と自分への言葉を見つめます。</p><button class="secondary" id="difficult">つらい日の手紙を書く</button></article></div></div></section>
 <section id="editor" class="panel" hidden><p class="caption" id="counter"></p><progress id="progress" max="4" aria-label="ワークの進み具合"></progress>
-<div class="page"><h2 tabindex="-1">今の気持ちをたしかめる</h2><label for="before">いま、どんな気分ですか？</label><select id="before"></select><label for="event">何がありましたか？</label><textarea id="event" placeholder="例：集合写真を見た。"></textarea><label for="thought">そのとき、どんな考えが浮かびましたか？</label><textarea id="thought" placeholder="例：みんなが私の写りを気にしている気がした。"></textarea><label for="other">ほかに考えられる見方はありますか？</label><textarea id="other" placeholder="例：写真を見た人がどう思ったかは、まだ分からない。"></textarea></div>
-<div class="page" hidden><h2 tabindex="-1">友人にかける言葉を、自分にも</h2><label for="friend">大切な友人が同じ気持ちなら、何と声をかけますか？</label><textarea id="friend" placeholder="例：比べてしまう日もあるよね。少し休もうか。"></textarea><button id="copy" class="secondary">友人への言葉を下の欄に写す</button><label for="self">今の自分に宛てて、どんな言葉を届けますか？</label><textarea id="self" placeholder="そのままでも、自分が受け取りやすい言い方でも。"></textarea></div>
-<div class="page" hidden><h2 tabindex="-1">今日のからだを振り返る</h2><p>温かいものを味わった、好きな音を聞いた、休んだ。今日、からだを通して経験したことはありますか？</p><label for="bodyNote">ひとつ思い浮かべるなら</label><textarea id="bodyNote" placeholder="例：毛布のやわらかさを感じた。"></textarea><p class="note">思い浮かばないとき、からだに注意を向けづらいときは、そのまま次へ進めます。</p></div>
+<div class="page"><h2 tabindex="-1">いまの自分に気づく</h2><label for="before">いま、どんな気分ですか？</label><select id="before"></select><label for="event" id="eventLabel">今日のひと場面</label><textarea id="event"></textarea><label for="feeling">そのときの気持ちに、名前をつけるなら？</label><textarea id="feeling" placeholder="例：ほっとした。悔しかった。少し疲れていた。"></textarea></div>
+<div class="page" hidden><h2 tabindex="-1" id="observeTitle">その場面を見つめる</h2><div id="dailyFields"><label for="effort">そのとき、自分が実際にしたことは？</label><textarea id="effort" placeholder="例：疲れていたけれど、自分から休憩を頼んだ。"></textarea><label for="strength">その行動に、どんな工夫や自分らしさが表れていましたか？</label><textarea id="strength" placeholder="例：無理を続ける前に、自分の様子に気づけた。"></textarea><details><summary>場面が思い浮かばないとき</summary><p>休んだこと、好きな音を聞いたこと、温かいものを味わったこと。からだを通して経験したごく小さなことも、書くきっかけになります。</p></details></div>
+<div id="difficultFields" hidden><label for="thought">そのとき、自分にどんな言葉をかけましたか？</label><textarea id="thought" placeholder="例：返事に困った。いつも自分はうまく話せない、と思った。"></textarea><label for="evidence">その考えに合う事実と、当てはまらない事実はありますか？</label><textarea id="evidence" placeholder="例：今日は言葉に詰まった。昨日は友人とゆっくり話せた。"></textarea><label for="other">うまくいかなかった部分をそのまま認めるなら、どんな言葉になりますか？ ほかの見方もあれば、自由に。</label><textarea id="other" placeholder="例：今日はうまく話せなかった。悔しさはまだある。ひとつの会話で自分のすべては決まらない。"></textarea><p class="note">気持ちを変えようとしなくても大丈夫です。しっくりくる別の見方がなければ、そのまま次へ。</p></div></div>
+<div class="page" hidden><h2 tabindex="-1">友人にかける言葉を、自分にも</h2><p>穏やかな日も、迷いが残る日も、誰にでもあります。大切な友人が今のあなたと同じ一日を過ごしたと想像してみてください。</p><label for="friend">そばにいる友人に、何と声をかけますか？</label><textarea id="friend" placeholder="例：今日はよく持ちこたえたね。今は少し休もうか。"></textarea><button id="copy" class="secondary">友人への言葉を下の欄に写す</button><label for="self">今の自分に宛てて、ひとこと。</label><textarea id="self" placeholder="そのままでも、自分が受け取りやすい言い方でも。"></textarea><label for="support">今の自分を支えるために、できそうなことは？</label><textarea id="support" placeholder="例：今夜は休む。明日、話せそうな人に一言だけ相談してみる。"></textarea></div>
 <div class="page" hidden><h2 tabindex="-1">手紙を閉じる前に</h2><p>自分に宛てた言葉</p><blockquote class="quote" id="letter"></blockquote><label for="after">いま、どんな気分ですか？</label><select id="after"></select><p class="note">気持ちが変わらなくても大丈夫です。保存すると、このブラウザの「過去の記録」から読み返したり削除したりできます。共用端末ではほかの利用者にも見える場合があります。</p></div>
 <div class="actions"><button id="back" class="secondary">戻る</button><button id="next" class="primary">次へ</button><button id="save" class="primary" hidden>この端末に保存する</button><button id="finish" class="secondary" hidden>保存せずに終える</button></div><button class="link" id="discard">途中でやめる</button></section>
-<section id="done" class="panel" hidden><h2 tabindex="-1">今日の振り返りはここまで。</h2><p id="doneNote"></p><button class="secondary" id="again">最初の画面へ</button></section>
+<section id="done" class="panel" hidden><h2 tabindex="-1">そんな人生だっていい。</h2><p>書けたことも、まだ言葉にならないことも、今日はここまで。</p><p id="doneNote"></p><button class="secondary" id="again">最初の画面へ</button></section>
 <section id="history" class="panel" hidden><h2 tabindex="-1">過去の記録</h2><p class="note">自分で保存した手紙だけを、このブラウザで読み返せます。</p><div id="records"></div></section>
 <section id="refs" class="panel" hidden><h2 tabindex="-1">研究背景</h2><p>このワークは、研究から着想を得たセルフケア用の試作品です。Dear Me. 自体の効果は未検証です。医療・診断・治療を目的としていません。</p>
-<details open><summary>友人にかけるような言葉を書く</summary><p>Seekis ら（2017）は女子大学生96名を対象に記述課題を比較しました。自分への思いやりについて書いた群では、直後の身体への肯定的な評価がほかの2群より高く、外見への不安には群間差がありませんでした。友人への言葉を写す手順は本アプリ独自の設計です。 <a rel="noreferrer noopener" target="_blank" href="https://doi.org/10.1016/j.bodyim.2017.09.003">原著論文</a></p></details>
-<details><summary>出来事・考え・別の見方を分ける</summary><p>Alleva ら（2015）のメタ分析では、考えを見直す技法を含む介入と身体イメージの改善との関連が報告されました。バイアスを補正した全体の効果は小さく、個々の技法単独の効果は特定できません。本アプリは認知行動療法の考え方を参考に、観察したことと解釈を分ける問いを置いています。 <a rel="noreferrer noopener" target="_blank" href="https://doi.org/10.1371/journal.pone.0139177">査読済みメタ分析</a></p></details>
-<details><summary>からだを通して経験したことに目を向ける</summary><p>Alleva ら（2015）は身体イメージに悩む女性81名を対象に、からだの働きについて書くプログラムを検討し、対照群と比べて身体への肯定的な評価などが改善したと報告しました。本アプリでは、感覚や休息も含めて振り返れる短い問いを用意しました。 <a rel="noreferrer noopener" target="_blank" href="https://doi.org/10.1016/j.bodyim.2015.07.001">原著論文</a></p></details>
+<details open><summary>気づく・つながりを思い出す・自分をいたわる</summary><p>Neff（2003）はセルフコンパッションの要素として、今の経験への気づき、苦しみは人に共通するという理解、自分へのやさしさを整理しました。これは概念を示す論文です。気持ちに名前をつけ、友人への言葉を自分にも宛てる手順は本アプリ独自のものです。 <a rel="noreferrer noopener" target="_blank" href="https://doi.org/10.1080/15298860309032">概念を示した論文</a></p></details>
+<details><summary>失敗した自分に言葉をかける</summary><p>Leary ら（2007）の実験5では、つらい出来事を振り返るときに自分を思いやる視点を促すと、否定的な気持ちに圧倒されずに、その出来事への自分の関わりを認めやすいことが示されました。つらい日のワークでは、うまくいかなかったことも認めながら、自分にどんな言葉をかけたいかを考えます。 <a rel="noreferrer noopener" target="_blank" href="https://pubmed.ncbi.nlm.nih.gov/17484611/">原著論文</a></p></details>
+<details><summary>自分を支える言葉と行動を選ぶ</summary><p>Gilbert（2009）によるコンパッション・フォーカスト・セラピー（CFT）の解説を参考に、温かい声かけと、自分を支える一歩を考える問いを置きました。Vidal と Soldevilla（2023）のメタ分析では、CFTによる一部の自己批判尺度の低下と、自分を安心させる力の改善が報告されました。対象や実施期間はこの短いワークと異なります。 <a rel="noreferrer noopener" target="_blank" href="https://doi.org/10.1192/apt.bp.107.005264">CFTの解説論文</a> ／ <a rel="noreferrer noopener" target="_blank" href="https://doi.org/10.1111/bjc.12394">CFTのメタ分析</a></p></details>
+<details><summary>友人にかけるような言葉を書く</summary><p>Seekis ら（2017）は女子大学生96名を対象に記述課題を比較しました。自分への思いやりについて書いた群では、直後の身体への肯定的な評価がほかの2群より高く、外見への不安には群間差がありませんでした。友人への言葉を写す手順は本アプリ独自の設計です。 <a rel="noreferrer noopener" target="_blank" href="https://doi.org/10.1016/j.bodyim.2017.09.003">原著論文</a></p></details>
+<details><summary>出来事・考え・別の見方を分ける</summary><p>Alleva ら（2015）のメタ分析では、考えを見直す技法を含む介入と身体イメージの改善との関連が報告されました。バイアスを補正した全体の効果は小さく、個々の技法単独の効果は特定できません。本アプリは認知行動療法の考え方を参考に、観察したこと、解釈、根拠、別の見方の順に振り返る問いを置いています。手順の参考にした英国NHSの <a rel="noreferrer noopener" target="_blank" href="https://www.nhs.uk/every-mind-matters/mental-wellbeing-tips/self-help-cbt-techniques/thought-record/">思考記録のガイド</a> も参照できます。 <a rel="noreferrer noopener" target="_blank" href="https://doi.org/10.1371/journal.pone.0139177">査読済みメタ分析</a></p></details>
+<details><summary>からだを通して経験したことに目を向ける</summary><p>Alleva ら（2015）は身体イメージに悩む女性81名を対象に、からだの働きについて書くプログラムを検討し、対照群と比べて身体への肯定的な評価などが改善したと報告しました。本アプリでは、日常の場面が思い浮かばないときの任意の例として、感覚や休息を紹介しています。 <a rel="noreferrer noopener" target="_blank" href="https://doi.org/10.1016/j.bodyim.2015.07.001">原著論文</a></p></details>
 </section><p role="status" id="notice"></p></main>
 <footer><p>Dear Me.　入力内容を外部に送信しません。保存は自分で選べます。</p></footer>
 <script>
 'use strict';
 const el = id => document.getElementById(id);
-const fields = ['before','event','thought','other','friend','self','bodyNote','after'];
-const labels = ['はじめの気持ち','出来事','浮かんだ考え','別の見方','友人への言葉','自分への言葉','からだを通して経験したこと','おわりの気持ち'];
+const fieldLabels = {
+  before:'はじめの気持ち',event:'出来事',feeling:'そのときの気持ち',effort:'実際にしたこと',strength:'工夫や自分らしさ',thought:'浮かんだ考え',evidence:'考えに合う事実・当てはまらない事実',other:'別の見方',friend:'友人への言葉',self:'自分への言葉',support:'自分を支える一歩',after:'おわりの気持ち'
+};
+const fields = Object.keys(fieldLabels);
+const routeNames = {daily:'日常の振り返り',difficult:'つらい日の振り返り'};
+const routeFields = {
+  daily:['before','event','feeling','effort','strength','friend','self','support','after'],
+  difficult:['before','event','feeling','thought','evidence','other','friend','self','support','after']
+};
+let route='daily';
+const legacyLabels = ['はじめの気持ち','出来事','浮かんだ考え','別の見方','友人への言葉','自分への言葉','からだを通して経験したこと','おわりの気持ち'];
 const views = ['home','editor','done','history','refs'];
 const pages = Array.from(document.querySelectorAll('.page'));
 const prefix = 'dear-me.letter.v1.';
@@ -63,7 +77,8 @@ function show(view) {
 }
 function renderStep() {
   pages.forEach((page,index)=>{page.hidden=index!==step;});
-  el('counter').textContent='手紙を書く　'+(step+1)+' / 4';
+  el('notice').textContent='';
+  el('counter').textContent=routeNames[route]+'　'+(step+1)+' / 4';
   el('progress').value=step+1;
   el('back').hidden=step===0;
   el('next').hidden=step===3;
@@ -98,9 +113,12 @@ function renderHistory() {
       let record;
       try {record=JSON.parse(localStorage.getItem(key));} catch {record=null;}
       if (record && typeof record.date==='string' && Number.isFinite(Date.parse(record.date)) && Array.isArray(record.values)) {
-        appendText(item,'summary',new Date(record.date).toLocaleString('ja-JP',{dateStyle:'long',timeStyle:'short'}));
+        const modern=record.version===2 && Object.hasOwn(routeNames,record.route);
+        const date=new Date(record.date).toLocaleString('ja-JP',{dateStyle:'long',timeStyle:'short'});
+        appendText(item,'summary',modern ? date+'　'+routeNames[record.route] : date);
         const dl=appendText(item,'dl','');
-        fields.forEach((id,i)=>{appendText(dl,'dt',labels[i]);appendText(dl,'dd',typeof record.values[i]==='string' && record.values[i] || '未記入');});
+        const names=modern ? routeFields[record.route].map(id=>fieldLabels[id]) : legacyLabels;
+        names.forEach((name,i)=>{appendText(dl,'dt',name);appendText(dl,'dd',typeof record.values[i]==='string' && record.values[i] || '未記入');});
       } else appendText(item,'summary','読み込めない記録');
       const remove=appendText(item,'button','この記録を削除');
       remove.className='danger';
@@ -112,7 +130,18 @@ function renderHistory() {
     }
   } catch {el('notice').textContent='この環境では端末の記録を読み込めません。保存せずにワークを使えます。';}
 }
-el('start').onclick=()=>{reset();active=true;show('editor');};
+function startRoute(chosen) {
+  reset();active=true;route=chosen;
+  const daily=route==='daily';
+  el('dailyFields').hidden=!daily;
+  el('difficultFields').hidden=daily;
+  el('observeTitle').textContent=daily?'小さな行動に目を向ける':'出来事と考えを分けてみる';
+  el('eventLabel').textContent=daily?'今日のひと場面を思い出すなら？':'気がかりな出来事を、事実だけで書くなら？';
+  el('event').placeholder=daily?'例：昼休みに同僚の話を聞いた。':'例：発表の途中で言葉に詰まった。';
+  show('editor');
+}
+el('daily').onclick=()=>startRoute('daily');
+el('difficult').onclick=()=>startRoute('difficult');
 el('workNav').onclick=()=>show(active?'editor':'home');
 el('historyNav').onclick=()=>show('history');
 el('refsNav').onclick=()=>show('refs');
@@ -125,7 +154,7 @@ el('copy').onclick=()=>{
   el('notice').textContent='';el('self').value=source;el('self').focus();
 };
 el('save').onclick=()=>{
-  const record={date:new Date().toISOString(),values:fields.map(id=>el(id).value)};
+  const record={version:2,route,date:new Date().toISOString(),values:routeFields[route].map(id=>el(id).value)};
   try {
     const bytes=crypto.getRandomValues(new Uint32Array(3));
     localStorage.setItem(prefix+record.date+'.'+Array.from(bytes).join('-'),JSON.stringify(record));
